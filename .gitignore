@@ -1,0 +1,7 @@
+.tools/
+/dist/
+__pycache__/
+*.pyc
+luac.out
+# In-game captures: uploaded to CurseForge by hand, not kept here
+/artwork/screenshots/

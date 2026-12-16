@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Hunter Tools Forever</title>
+  <desc id="description">An original emblem: a golden paw print over two crossed arrows inside a forest-green ring, on a rich dark-brown field framed by a fine gold border.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#49301c"/>
+      <stop offset="0.6" stop-color="#2b190f"/>
+      <stop offset="1" stop-color="#170e09"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4d38b"/>
+      <stop offset="0.32" stop-color="#d5a956"/>
+      <stop offset="0.64" stop-color="#96703a"/>
+      <stop offset="1" stop-color="#e9bf6a"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9e27a"/>
+      <stop offset="0.5" stop-color="#5c9a3a"/>
+      <stop offset="1" stop-color="#265522"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8fd45a" stop-opacity="0.32"/>
+      <stop offset="0.7" stop-color="#3d7a2c" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#12300f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0c0"/>
+      <stop offset="0.45" stop-color="#e9bd62"/>
+      <stop offset="1" stop-color="#a06c26"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6b4423"/>
+      <stop offset="0.5" stop-color="#b98450"/>
+      <stop offset="1" stop-color="#5a371b"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4f7f5"/>
+      <stop offset="0.5" stop-color="#c3ccc6"/>
+      <stop offset="1" stop-color="#7c8880"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#080502" flood-opacity="0.7"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <!-- An upright arrow, turned twice to cross. -->
+    <g id="arrow">
+      <path d="M504 190 H520 V790 H504 Z" fill="url(#wood)" stroke="#3a2210" stroke-width="3"/>
+      <path d="M512 108 L548 206 L512 188 L476 206 Z" fill="url(#steel)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M504 700 L470 740 V836 L504 800 Z M520 700 L554 740 V836 L520 800 Z" fill="url(#forest)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <g id="pawshape">
+      <ellipse cx="410" cy="424" rx="40" ry="56" transform="rotate(-24 410 424)"/>
+      <ellipse cx="474" cy="368" rx="42" ry="60" transform="rotate(-8 474 368)"/>
+      <ellipse cx="550" cy="368" rx="42" ry="60" transform="rotate(8 550 368)"/>
+      <ellipse cx="614" cy="424" rx="40" ry="56" transform="rotate(24 614 424)"/>
+      <path d="M512 452 C566 452 588 500 616 532 C648 570 630 626 580 624 C552 622 536 610 512 610 C488 610 472 622 444 624 C394 626 376 570 408 532 C436 500 458 452 512 452 Z"/>
+    </g>
+  </defs>
+  <path d="M0 0H1024V1024H0Z" fill="url(#background)"/>
+  <rect x="46" y="46" width="932" height="932" rx="94" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <rect x="62" y="62" width="900" height="900" rx="80" fill="none" stroke="#b48b45" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M512 91 L525 108 L512 125 L499 108 Z M512 899 L525 916 L512 933 L499 916 Z" fill="url(#gold)"/>
+  <circle cx="512" cy="480" r="360" fill="url(#aura)"/>
+  <g filter="url(#shadow)">
+    <circle cx="512" cy="480" r="300" fill="#10200e" fill-opacity="0.6"/>
+    <circle cx="512" cy="480" r="300" fill="none" stroke="#8fd45a" stroke-width="30" filter="url(#glow)" opacity="0.45"/>
+    <circle cx="512" cy="480" r="300" fill="none" stroke="url(#gold)" stroke-width="30"/>
+    <circle cx="512" cy="480" r="300" fill="none" stroke="url(#forest)" stroke-width="22"/>
+    <g stroke="#f0ca78" stroke-width="5" stroke-linecap="round" opacity="0.9">
+      <path d="M512 172 V188" transform="rotate(15 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(45 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(75 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(105 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(135 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(165 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(195 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(225 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(255 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(285 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(315 512 480)"/>
+      <path d="M512 172 V188" transform="rotate(345 512 480)"/>
+    </g>
+    <circle cx="512" cy="480" r="338" fill="none" stroke="#f0ca78" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="512" cy="480" r="350" fill="none" stroke="#b48b45" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="3 12"/>
+  </g>
+  <g filter="url(#shadow)">
+    <use href="#arrow" transform="rotate(45 512 480)"/>
+    <use href="#arrow" transform="rotate(-45 512 480)"/>
+  </g>
+  <use href="#pawshape" fill="#ffd977" filter="url(#glow)" opacity="0.4"/>
+  <g filter="url(#shadow)">
+    <use href="#pawshape" fill="url(#paw)" stroke="#3a2210" stroke-width="14" stroke-linejoin="round"/>
+    <use href="#pawshape" fill="url(#paw)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <path d="M359 850H457 M567 850H665" fill="none" stroke="#b98e47" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M512 837 L524 850 L512 863 L500 850 Z" fill="url(#gold)"/>
+</svg>

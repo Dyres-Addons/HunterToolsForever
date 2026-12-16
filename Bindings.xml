@@ -1,0 +1,4 @@
+<Bindings>
+    <Binding name="CLICK HunterToolsForeverFeedPet:LeftButton" runOnUp="true" header="HUNTERTOOLSFOREVER"
+        category="Dyre's AddOns"/>
+</Bindings>

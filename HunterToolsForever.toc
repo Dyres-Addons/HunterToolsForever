@@ -1,0 +1,21 @@
+## Interface: 16001, 11509
+## Title: Hunter Tools Forever
+## Notes: Pet feeding, macros, and renaming, with your aspects, reminders, procs, stings, and swing timer in one place
+## Author: Dyre
+## Version: 1.0.0
+## IconTexture: Interface\Icons\Ability_Hunter_BeastTaming
+## Category: Hunter
+## Group: DyresToolkit
+## OptionalDeps: DyresToolkit, DyresBuffReminders, DyresDebuffTracker, DyresCombatTools
+## SavedVariablesPerCharacter: HunterToolsForeverDB
+
+Commands.lua
+Core.lua
+Rename.lua
+FoodData.lua
+Food.lua
+Messages.lua
+Feed.lua
+FoodList.lua
+Macros.lua
+Options.lua

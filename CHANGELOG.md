@@ -1,0 +1,17 @@
+# Changelog
+
+Player-facing changes for each Hunter Tools Forever release, newest first. The
+release builder copies the section for the TOC version into the GitHub release
+notes and the CurseForge changelog, and fails if that section is missing.
+
+## 1.0.0
+The first release. For WoW: Forever and Classic Era.
+
+### Features
+- **Feeding button.** One click, or one key, feeds your pet. It picks the lowest-level food that still gives the most happiness, so your good food lasts. A face and a green, yellow, or red border show how your pet feels.
+- **Low food warning.** The button glows red when you're down to 5 pieces of food, or any number up to 40 you pick.
+- **Food list.** Right-click the button or type `/htf food` to see the food in your bags your pet eats, and how much happiness each one gives. Click a food to feed it, drag foods to set which goes first, or check "Pet food" to use only the ones you pick.
+- **Conserve food.** Turn it on and the button won't feed a pet that's already Happy. It tells you so with a message you can write yourself.
+- **Five macros** you can turn on: "! Pet Heal", "! Send Pet", "! Pet Back Off", "! Disengage", and "! Feed Pet".
+- **Rename your pet** from the settings, or with `/htf rename_pet Fluffy`. Classic Era allows one rename per pet, so there it asks first.
+- **Your Hunter settings in one place.** Reminders, aspect bar, ammo count, chimes, procs, DoT tracker, crowd control, and swing timer from my other AddOns all have a page here.

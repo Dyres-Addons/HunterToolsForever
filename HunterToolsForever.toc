@@ -2,7 +2,7 @@
 ## Title: Hunter Tools Forever
 ## Notes: Pet feeding, macros, and renaming, with your aspects, reminders, procs, stings, and swing timer in one place
 ## Author: Dyre
-## Version: 1.0.0
+## Version: 1.0.1
 ## IconTexture: Interface\Icons\Ability_Hunter_BeastTaming
 ## Category: Hunter
 ## Group: DyresToolkit

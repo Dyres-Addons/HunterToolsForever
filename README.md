@@ -16,7 +16,8 @@ feeds it. Right-click opens the food list.
   counts instead.
 - Foods marked "Pet food" are the only ones it uses, for the pets that eat them.
   Food with a buff and quest items are used only when marked.
-- It glows red when you are low on food (5 left at first, up to 40, 0 is off).
+- It glows red when your pet is Unhappy, and when you are low on food (5 left at
+  first, up to 40, 0 is off).
 - "Conserve food" keeps it from feeding a Happy pet, with a message of your own.
 - You can't feed a pet in combat. That is the game's rule.
 

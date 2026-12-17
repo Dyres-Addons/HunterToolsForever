@@ -123,13 +123,16 @@ end
 -- mood is the face and the thin border (green, yellow, red); low food is the
 -- action bars' proc glow in red around it all (Dyre: "the game's cooler glow
 -- instead of the flashing red border"). The count stays white: red was hard to
--- read on the food's picture.
+-- read on the food's picture. An Unhappy pet glows too, until it eats (Dyre,
+-- 2026-12-16: "glow is missing, bug"): the face says which one it is, and the
+-- tooltip says both.
 local function Draw()
     state.low = IsLow()
-    button.alert:SetShown(state.low)
-    if state.low and not button.glow:IsPlaying() then
+    local glow = state.low or state.happiness == UNHAPPY and not state.eating
+    button.alert:SetShown(glow)
+    if glow and not button.glow:IsPlaying() then
         button.glow:Play()
-    elseif not state.low then
+    elseif not glow then
         button.glow:Stop()
     end
     DrawFace()

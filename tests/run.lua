@@ -50,6 +50,8 @@ local function load(options)
                 part = opts.part, host = opts.host, primer = opts.primer, link = opts.link}
         end
         toolkit.SettingsSectionTitle = function(_, key) return key == "control" and "Owner's name" or nil end
+        toolkit.SettingsSections = function(addon)
+            return addon == "DyresBuffReminders" and options.reminderSections or {} end
         toolkit.AddWidgetSettings = function(_, _, shown, opts) state.sizes = state.sizes or {}
             state.sizes[opts.labels.scale] = shown end
         toolkit.OpenSettings = function(page) state.opened = page end
@@ -1069,6 +1071,9 @@ test("companions: each Hunter feature has its page, its top switch on the main p
         .. "Aspect bar=DyresBuffReminders.aspectBar Consumables=DyresBuffReminders.consumables Chimes=DyresBuffReminders.chimes Procs=DyresBuffReminders.procs "
         .. "DoT Tracker=DyresDebuffTracker.tracker DoTs=DyresDebuffTracker.dots "
         .. "Owner's name=DyresDebuffTracker.control Swing Timer=DyresCombatTools.swing")
+    for _, call in ipairs(load({reminderSections = {"petTaunt", "reminders"}}).sections) do
+        equal(call.key == "petTaunt", false, "one pet taunt switch when Buff Reminders' own works")
+    end
     for _, call in ipairs(load({sectionsVersion = 2}).sections) do
         equal(call.part, nil, "an older Toolkit shows each section whole, on its own page")
     end
@@ -1121,8 +1126,16 @@ test("warnings: mood and low food show at the same time, each its own way", func
     equal(button.alert.shown, true, "low on food: the glow")
     items[1][3] = 30
     state.fire("BAG_UPDATE_DELAYED")
-    equal(button.alert.shown, false)
+    equal(button.alert.shown, true, "an Unhappy pet glows with plenty of food")
+    equal(button.glow.playing, true)
     equal(button.face.atlas, "UI-PetMad", "the mood stays")
+    state.auras = {1539}
+    state.fire("UNIT_AURA", "pet")
+    equal(button.alert.shown, false, "not while it eats")
+    state.auras, state.happiness = {}, 2
+    state.fire("UNIT_AURA", "pet")
+    equal(button.alert.shown, false, "nor for a Content one")
+    equal(button.glow.playing, false)
     items[1][3] = 3
     state.happiness = 3
     state.fire("BAG_UPDATE_DELAYED")

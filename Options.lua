@@ -115,7 +115,9 @@ local PAGES = {
         {owner = DBR, key = "reminders", title = "Reminders",
             primer = "Dyre's Buff Reminders shows an icon when you have no aspect on or no pet out, and one "
                 .. "click fixes it. Install Dyre's Buff Reminders from CurseForge."},
-        {owner = DCT, key = "petTaunt", title = "Pet taunt warning",
+        -- Not with Dyre's Buff Reminders 1.22.1: its own row, above, is the same
+        -- switch then, and its "petTaunt" section says so (one switch per page).
+        {owner = DCT, key = "petTaunt", title = "Pet taunt warning", unless = DBR,
             primer = "Dyre's Threat and Combat Tools warns you when Growl is on autocast in a group you don't "
                 .. "tank. Install Dyre's Threat and Combat Tools from CurseForge."}},
     {title = "Aspect bar",
@@ -156,8 +158,23 @@ local function InParts()
     return (tonumber(HTF.toolkit.SETTINGS_SECTIONS_VERSION) or 0) >= 3
 end
 
+local function Registered(addon, key)
+    if type(HTF.toolkit.SettingsSections) ~= "function" then
+        return false
+    end
+    for _, registered in ipairs(HTF.toolkit.SettingsSections(addon)) do
+        if registered == key then
+            return true
+        end
+    end
+    return false
+end
+
 local function AddSection(page, layout, section, part)
     local owner = section.owner
+    if section.unless and Registered(section.unless.addon, section.key) then
+        return
+    end
     local link = {addon = owner.addon, name = section.title, button = "Open settings",
         tooltip = "Opens " .. owner.name .. "'s settings.",
         missing = "Install " .. owner.name .. " from CurseForge."}

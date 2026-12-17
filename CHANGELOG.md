@@ -4,6 +4,11 @@ Player-facing changes for each Hunter Tools Forever release, newest first. The
 release builder copies the section for the TOC version into the GitHub release
 notes and the CurseForge changelog, and fails if that section is missing.
 
+## 1.0.1
+### Fixes
+- The feeding button glows red when your pet is Unhappy too, not only when you're low on food. An Unhappy pet does less damage and loses loyalty, so you'll want to see that one. The glow stops as soon as it starts eating.
+- The Reminders page shows the switch for the pet taunt warning once, not twice, when you have both Dyre's Buff Reminders 1.22.1 and Dyre's Threat and Combat Tools.
+
 ## 1.0.0
 The first release. For WoW: Forever and Classic Era.
 

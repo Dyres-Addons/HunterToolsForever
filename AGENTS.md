@@ -71,7 +71,7 @@ Agreed for 1.0.0 (Dyre, 2026-12-16):
 - Options.lua PAGES shows their Hunter settings through the Toolkit's settings
   sections; the owners keep the features and the saved values.
 - Two signs, never one color for both: the face and thin border are the mood,
-  the red proc glow is low food. The count stays white.
+  the red proc glow is low food, or an Unhappy pet that is not eating. The count stays white.
 - The low pet food warning is on the feeding button only (`db.feed.warnAt`), not
   in Dyre's Buff Reminders' Consumables bar (Dyre, 2026-12-16: "Move it").
 

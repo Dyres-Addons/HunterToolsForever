@@ -28,11 +28,19 @@ Your whole Hunter kit in one place: pet feeding, pet macros and renaming, an asp
 
 Upload these from `artwork/screenshots/`, with these captions:
 
-| File | Caption |
-| --- | --- |
-| gallery-low-food-warning.png | The feeding button: your pet's mood on its face and border, and a red glow when you're low on food. |
-| gallery-food-list.png | The food list: what your pet eats, how much happiness it gives, and which food is next. |
-| gallery-feeding-button.png | Hover over the button for your pet's mood, loyalty, and diet. Retake it first: it shows an older look. |
+| File | Title | Caption |
+| --- | --- | --- |
+| gallery-low-food-warning.png | The feeding button | One click feeds your pet. The face shows its mood, and the red glow means you're low on food. |
+| gallery-unhappy-pet.png | A hungry pet | The button glows red when your pet is Unhappy. Hover over it for your pet's damage, loyalty, and diet. |
+| gallery-stop-trying-to-make-me-fat.png | Wellington has had enough | Turn on Conserve food, and your pet tells you when it's full. Write your own messages, too. |
+| gallery-food-list.png | The food list | Everything in your bags your pet eats, and how much happiness it gives. Drag foods to choose which goes first. |
+| gallery-missing-pet-and-aspect.png | No pet, no aspect | Forgot your pet or your aspect? Each gets a glowing icon, and one click fixes it. |
+| gallery-pet-died.png | One click brings your pet back | When your pet dies, click the Pet reminder to revive it. If it's dismissed, the same click calls it. |
+| forever-hunter-aspect-bar.png (Dyre's Buff Reminders) | Aspect bar | A button for each aspect you know. The one that's up has a gold border. |
+| hunter-swing-timer.jpg (Dyre's Threat and Combat Tools) | Swing timer | The red end of the bar is Auto Shot's cast, so hold still while you're in it. |
+| range-states.png (Dyre's Threat and Combat Tools) | Range box | One look tells you if you're too far, in range, in the dead zone, or in melee. |
+
+Still wanted: stings on several mobs.
 
 ## Description
 
@@ -47,7 +55,7 @@ The pet tools are its own. The rest comes from my other AddOns that work for eve
 ### Pet feeding
 - **One click, or one key, feeds your pet.** The feeding button finds the food in your bags your pet eats and picks the lowest-level one that still gives the most happiness, so your good food lasts.
 - **See your pet's mood.** The button has the face you know from the pet frame and a green, yellow, or red border. Hover over it for your pet's damage, loyalty, and diet.
-- **Know when you're low.** The button glows red when you're down to your last 5 pieces of food. Pick any number up to 40, or turn it off.
+- **Know when something's wrong.** The button glows red when your pet is Unhappy, and when you're down to your last 5 pieces of food. Pick any number up to 40, or turn it off.
 - **The food list** (right-click the button) shows every food you carry that your pet eats, and how much happiness each one gives. Click one to feed it, drag them to choose which goes first, or check **Pet food** to use only the ones you pick. Food that gives you a buff is never used unless you check it.
 - **Conserve food** stops the button from feeding a pet that's already Happy. Write your own messages for it, with your pet's name in them, and it picks one at random. My favorite is *Wellington says "Stop trying to make me fat!"*
 

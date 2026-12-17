@@ -49,10 +49,14 @@ The settings page also has a button for the rename. `/huntertools` works the sam
 ## The other Dyre's AddOns
 
 The feeding button needs [Dyre's Toolkit](https://github.com/Dyres-Addons/DyresToolkit).
-Reminders, the aspect bar, ammo, chimes, and procs come from Dyre's Buff Reminders; the DoT
+Reminders, the aspect bar, ammo, the low mana and low health warnings, chimes, and procs come from
+Dyre's Buff Reminders; the DoT
 tracker and crowd control from Dyre's Debuff Tracker; the swing timer and the
 pet taunt warning from Dyre's Threat and Combat Tools. Their Hunter settings show
 on this AddOn's pages. The CurseForge app installs them all.
+
+The low mana warning tells you to drink before the next fight. The low health
+warning tells you to heal up first. Both are off until you turn them on.
 
 ## Support
 

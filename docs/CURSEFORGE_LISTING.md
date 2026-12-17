@@ -70,10 +70,12 @@ Turn on the ones you want, and they show up in your character's macros, ready fo
 ### Pet name
 - Click **Rename my pet** in the settings, or type `/htf rename_pet Fluffy`. On Forever you can do it as often as you like. Classic Era gives you one rename per pet, so there it asks first.
 
-### Aspects, reminders, and ammo, with Dyre's Buff Reminders installed
+### Aspects, reminders, ammo, and warnings, with Dyre's Buff Reminders installed
 - The **aspect bar** has a button for each aspect you know, so you can swap with one click.
 - An icon shows when you have **no aspect on** or **no pet out**, and a click fixes it.
 - Your **ammo count** shows your arrows or bullets, and it turns red when you run low.
+- A **low mana warning** tells you to drink before the next fight. It's off until you turn it on.
+- A **low health warning** tells you to heal up before the next fight. It's off until you turn it on too.
 
 ### Chimes and procs, with Dyre's Buff Reminders installed
 - **Cooldown chimes** play a sound just before Feign Death, Freezing Trap, Rapid Fire, and your other key abilities are ready.

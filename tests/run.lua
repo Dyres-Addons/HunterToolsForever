@@ -1065,10 +1065,14 @@ test("companions: each Hunter feature has its page, its top switch on the main p
         local list = call.part == "master" and masters or rest
         equal(call.part == "master", call.page == "Hunter Tools Forever")
         list[#list + 1] = call.part == "master" and call.key or call.page .. "=" .. call.addon .. "." .. call.key
+        -- Dyre, 2026-12-17: the low warnings keep their switch on their own page.
+        local whole = call.key == "lowMana" or call.key == "lowHealth"
+        equal(call.part ~= nil, not whole, call.key .. ": a part only for the others")
     end
     equal(table.concat(masters, " "), "reminders petTaunt aspectBar consumables chimes procs tracker dots control swing")
     equal(table.concat(rest, " "), "Reminders=DyresBuffReminders.reminders Reminders=DyresCombatTools.petTaunt "
-        .. "Aspect bar=DyresBuffReminders.aspectBar Consumables=DyresBuffReminders.consumables Chimes=DyresBuffReminders.chimes Procs=DyresBuffReminders.procs "
+        .. "Aspect bar=DyresBuffReminders.aspectBar Consumables=DyresBuffReminders.consumables "
+        .. "Low mana warning=DyresBuffReminders.lowMana Low health warning=DyresBuffReminders.lowHealth Chimes=DyresBuffReminders.chimes Procs=DyresBuffReminders.procs "
         .. "DoT Tracker=DyresDebuffTracker.tracker DoTs=DyresDebuffTracker.dots "
         .. "Owner's name=DyresDebuffTracker.control Swing Timer=DyresCombatTools.swing")
     for _, call in ipairs(load({reminderSections = {"petTaunt", "reminders"}}).sections) do

@@ -69,7 +69,11 @@ Agreed for 1.0.0 (Dyre, 2026-12-16):
 ## Other Dyre's AddOns
 
 - Options.lua PAGES shows their Hunter settings through the Toolkit's settings
-  sections; the owners keep the features and the saved values.
+  sections; the owners keep the features and the saved values. Dyre's Buff
+  Reminders' "lowMana" and "lowHealth" pages come after Consumables (both
+  off by default; Dyre, 2026-12-16). They are `onPage`: the whole section,
+  top switch too, is on its own page, and the main page has no switch for
+  them (Dyre, 2026-12-17: players would not look for it there).
 - Two signs, never one color for both: the face and thin border are the mood,
   the red proc glow is low food, or an Unhappy pet that is not eating. The count stays white.
 - The low pet food warning is on the feeding button only (`db.feed.warnAt`), not

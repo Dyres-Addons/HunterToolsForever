@@ -128,6 +128,14 @@ local PAGES = {
         {owner = DBR, key = "consumables", title = "Consumables",
             primer = "Dyre's Buff Reminders counts your arrows or bullets and warns you when you run low. "
                 .. "Install Dyre's Buff Reminders from CurseForge."}},
+    {title = "Low mana warning",
+        {owner = DBR, key = "lowMana", title = "Low mana warning", onPage = true,
+            primer = "Dyre's Buff Reminders warns you when your mana is low, so you can drink before the next "
+                .. "fight. Install Dyre's Buff Reminders from CurseForge."}},
+    {title = "Low health warning",
+        {owner = DBR, key = "lowHealth", title = "Low health warning", onPage = true,
+            primer = "Dyre's Buff Reminders warns you when your health is low, so you can heal up before the "
+                .. "next fight. Install Dyre's Buff Reminders from CurseForge."}},
     {title = "Chimes",
         {owner = DBR, key = "chimes", title = "Chimes",
             primer = "Dyre's Buff Reminders plays a sound just before your important spells are ready again. "
@@ -153,7 +161,9 @@ local PAGES = {
 }
 
 -- With sections version 3, each owner's top switch goes on our main page and
--- its other rows on their own page, greyed while that switch is off.
+-- its other rows on their own page, greyed while that switch is off. A section
+-- with onPage keeps its switch on its own page (Dyre, 2026-12-17: off by
+-- default, and players would not look for the switch on the main page).
 local function InParts()
     return (tonumber(HTF.toolkit.SETTINGS_SECTIONS_VERSION) or 0) >= 3
 end
@@ -196,7 +206,9 @@ local function AddCompanions(layout)
         end
         for _, entry in ipairs(PAGES) do
             for _, section in ipairs(entry) do
-                AddSection(category, layout, section, "master")
+                if not section.onPage then
+                    AddSection(category, layout, section, "master")
+                end
             end
         end
     end
@@ -207,7 +219,7 @@ local function AddCompanions(layout)
             and HTF.toolkit.SettingsSectionTitle(first.owner.addon, first.key)
         local page, pageLayout = Settings.RegisterVerticalLayoutSubcategory(category, title or entry.title)
         for _, section in ipairs(entry) do
-            AddSection(page, pageLayout, section, InParts() and "rest" or nil)
+            AddSection(page, pageLayout, section, InParts() and not section.onPage and "rest" or nil)
         end
     end
 end

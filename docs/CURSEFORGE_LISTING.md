@@ -48,11 +48,9 @@ Paste this with the description editor in Markdown mode. Pasted into the rich
 text editor, the headings, bullets, and bold show as raw, escaped markdown.
 
 ```markdown
-**Installs with it:** Hunter Tools Forever comes with five of my other AddOns: Dyre's Toolkit, Dyre's Buff Reminders, Dyre's Debuff Tracker, Dyre's Threat and Combat Tools, and Dyre's Sounds. The CurseForge app adds them for you. Each one does one job and works on every class.
-
 I play a Hunter, and I wanted everything that takes in one place: the pet, the aspects, the ammo, the stings, and the shots. Hunter Tools Forever is that place. It feeds your pet, keeps your pet macros, shows your aspects, reminders, procs, and timers, and you control all of it from one page: `/htf`.
 
-The pet tools are its own. The rest comes from my other AddOns that work for every class: Dyre's Buff Reminders, Dyre's Debuff Tracker, and Dyre's Threat and Combat Tools. The CurseForge app installs all three with Hunter Tools Forever, and their Hunter settings show right on its pages, with the main on/off switches together on the first page. Turn on only what you want.
+Some of it comes from five of my other AddOns, and the CurseForge app installs all five with Hunter Tools Forever: Dyre's Toolkit, Dyre's Buff Reminders, Dyre's Debuff Tracker, Dyre's Threat and Combat Tools, and Dyre's Sounds. Each one does one job well and works on every class that needs it, and Hunter Tools Forever brings them together as an integrated suite that gives Hunters the tools they need for the best experience possible. The whole suite's settings show right on Hunter Tools Forever's pages. Each part has its own on/off switch on Hunter Tools Forever's main page, so you can turn on only what you want without disabling them in the AddOn list.
 
 ### Pet feeding
 - **One click, or one key, feeds your pet.** The feeding button finds the food in your bags your pet eats and picks the lowest-level one that still gives the most happiness, so your good food lasts.

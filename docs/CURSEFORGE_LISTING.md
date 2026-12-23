@@ -48,6 +48,8 @@ Paste this with the description editor in Markdown mode. Pasted into the rich
 text editor, the headings, bullets, and bold show as raw, escaped markdown.
 
 ```markdown
+**Installs with it:** Hunter Tools Forever comes with five of my other AddOns: Dyre's Toolkit, Dyre's Buff Reminders, Dyre's Debuff Tracker, Dyre's Threat and Combat Tools, and Dyre's Sounds. The CurseForge app adds them for you. Each one does one job and works on every class.
+
 I play a Hunter, and I wanted everything that takes in one place: the pet, the aspects, the ammo, the stings, and the shots. Hunter Tools Forever is that place. It feeds your pet, keeps your pet macros, shows your aspects, reminders, procs, and timers, and you control all of it from one page: `/htf`.
 
 The pet tools are its own. The rest comes from my other AddOns that work for every class: Dyre's Buff Reminders, Dyre's Debuff Tracker, and Dyre's Threat and Combat Tools. The CurseForge app installs all three with Hunter Tools Forever, and their Hunter settings show right on its pages, with the main on/off switches together on the first page. Turn on only what you want.
@@ -105,6 +107,7 @@ Turn on the ones you want, and they show up in your character's macros, ready fo
 ### What gets installed with it
 - Dyre's Toolkit is the home of all my AddOns. The feeding button and macros need it, and the CurseForge app installs it for you.
 - Dyre's Buff Reminders, Dyre's Debuff Tracker, and Dyre's Threat and Combat Tools come with it for the parts marked above. If one is missing, the rest still works, and its page tells you what to install.
+- Dyre's Sounds comes with Dyre's Buff Reminders, which plays its sounds through it.
 
 ### Compatibility
 For WoW: Forever 1.60.1 and Classic Era 1.15.9.

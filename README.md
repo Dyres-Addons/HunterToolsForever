@@ -49,7 +49,7 @@ The settings page also has a button for the rename. `/huntertools` works the sam
 ## The other Dyre's AddOns
 
 The feeding button needs [Dyre's Toolkit](https://github.com/Dyres-Addons/DyresToolkit).
-Reminders, the aspect bar, ammo, the low mana and low health warnings, chimes, and procs come from
+Reminders, the aspect bar, ammo, weapon stone, oil, and food reminders, the low mana and low health warnings, chimes, and procs come from
 Dyre's Buff Reminders; the DoT
 tracker and crowd control from Dyre's Debuff Tracker; the swing timer and the
 pet taunt warning from Dyre's Threat and Combat Tools. Their Hunter settings show

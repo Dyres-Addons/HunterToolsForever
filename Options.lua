@@ -127,7 +127,8 @@ local PAGES = {
     {title = "Consumables",
         {owner = DBR, key = "consumables", title = "Consumables",
             primer = "Dyre's Buff Reminders counts your arrows or bullets and warns you when you run low. "
-                .. "Install Dyre's Buff Reminders from CurseForge."}},
+                .. "It also shows an icon when your weapon has no sharpening stone, weightstone, or oil, or when you "
+                .. "have no food buff. Install Dyre's Buff Reminders from CurseForge."}},
     {title = "Low mana warning",
         {owner = DBR, key = "lowMana", title = "Low mana warning", onPage = true,
             primer = "Dyre's Buff Reminders warns you when your mana is low, so you can drink before the next "

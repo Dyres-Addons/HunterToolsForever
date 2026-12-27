@@ -74,6 +74,7 @@ Turn on the ones you want, and they show up in your character's macros, ready fo
 - The **aspect bar** has a button for each aspect you know, so you can swap with one click.
 - An icon shows when you have **no aspect on** or **no pet out**, and a click fixes it.
 - Your **ammo count** shows your arrows or bullets, and it turns red when you run low.
+- **Weapon stone** and **Weapon oil** show a red icon when your melee weapon has none on and you carry one you can use. **Well Fed** does the same while you have no food buff, and it's off until you turn it on.
 - A **low mana warning** tells you to drink before the next fight. It's off until you turn it on.
 - A **low health warning** tells you to heal up before the next fight. It's off until you turn it on too.
 

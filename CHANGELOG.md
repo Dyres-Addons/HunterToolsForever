@@ -4,6 +4,10 @@ Player-facing changes for each Hunter Tools Forever release, newest first. The
 release builder copies the section for the TOC version into the GitHub release
 notes and the CurseForge changelog, and fails if that section is missing.
 
+## 1.2.0
+### Features
+- With Dyre's Buff Reminders 1.27.0, the **Consumables** page also has reminders for a **Weapon stone**, **Weapon oil**, and **Well Fed**. A red icon shows when your melee weapon has no sharpening stone or weightstone and you carry one that fits, and it checks both hands. Oils work the same way, for your main hand. Well Fed shows while you have no food buff, and it's off until you turn it on.
+
 ## 1.1.0
 ### Features
 - Low mana and low health warnings from Dyre's Buff Reminders now have their own pages here. Both are off until you turn them on.
